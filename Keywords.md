@@ -1,0 +1,4 @@
+- AI testing
+- Testing and verification of DNN
+- Meta-modelling
+- Domain Specific Language
