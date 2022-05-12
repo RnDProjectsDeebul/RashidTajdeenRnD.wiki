@@ -1,3 +1,23 @@
+## May 12 [Prof]
+
+### Feedback
+# Rashid
+
+1. Maybe -> fix it ASAP . No maybe we will do survey 
+2. Testing & Verification : 
+	- Requirements for verification ? 
+	- Why verification ? 
+3. Why blenderproc is not enough ? 
+4. What value addition by DSL? 
+5. Example for what you want to do , A simple example on the workflow 
+6. Comparison with Traditional Computer vision testing 
+7. What is the Abstractions for the DSL language 
+8. If object occluded do something =? dont do this
+    - Why dont do this ?
+    - Why is it not enough
+
+Example : Drone application 
+	  
 ## May 4th
 
 * Research Questions:
