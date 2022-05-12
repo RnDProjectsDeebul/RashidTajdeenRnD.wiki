@@ -31,3 +31,7 @@ Example : Drone application
   * How are classical software and AI software tested? How are they both different from each other?
 
 * Model to model transformation: Rules/criteria -> blender script
+
+### Some DSL example
+1. https://scenic-lang.readthedocs.io/en/latest/index.html
+2. https://link.springer.com/article/10.1007/s10994-021-06120-5
