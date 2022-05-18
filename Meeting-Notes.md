@@ -1,7 +1,6 @@
 ## May 12 [Prof]
 
 ### Feedback
-# Rashid
 
 1. Maybe -> fix it ASAP . No maybe we will do survey 
 2. Testing & Verification : 
