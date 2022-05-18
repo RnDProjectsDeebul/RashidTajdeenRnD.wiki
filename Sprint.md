@@ -1,3 +1,9 @@
+## April 15th
+
+#### Goal
+
+1. Update Readme
+
 ## May 16th 
 
 #### Goal
