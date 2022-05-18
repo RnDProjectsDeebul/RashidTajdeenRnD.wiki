@@ -2,9 +2,10 @@
 
 #### Goal
 
+- Draft proposal 
 - Use python/cpp modules instead of jupyter notebooks, in one automated pipeline (pytorch template), with online logging
   - \<defining the model and tasks on DNN\>
-- Draft proposal 
+- Create a one simple DSL
 - Summary of AI testing -> to be used in the introduction update wiki
 - Goal of RnD write 1 paragraph 
 - Do something with technical requirement like blender
