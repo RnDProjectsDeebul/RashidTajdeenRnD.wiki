@@ -8,7 +8,7 @@
 - Do something with technical requirement like blender
 - Use python/cpp modules instead of jupyter notebooks, in one automated pipeline (pytorch template), with online logging
   - \<defining the model and tasks on DNN\>
-- Create a one simple DSL
+- Create one simple DSL
 - Presentation - What is the problem and why is it important?
 - Update Readme
 
