@@ -2,16 +2,23 @@
 
 #### Goal
 
-1. Update Readme
+- Use python/cpp modules instead of jupyter notebooks, in one automated pipeline (pytorch template), with online logging
+  - \<defining the model and tasks on DNN\>
+- Draft proposal 
+- Summary of AI testing -> to be used in the introduction update wiki
+- Goal of RnD write 1 paragraph 
+- Do something with technical requirement like blender
+- Presentation - What is the problem and why is it important?
+- Update Readme
 
 ## May 16th 
 
 #### Goal
 
-1. Draft proposal 
-2. Summary of AI testing -> to be used in the introduction update wiki
-3. Goal of RnD write 1 paragraph 
-4. Do something with technical requirement like blender 
+- Draft proposal 
+- Summary of AI testing -> to be used in the introduction update wiki
+- Goal of RnD write 1 paragraph 
+- Do something with technical requirement like blender 
 
 #### Log
 
