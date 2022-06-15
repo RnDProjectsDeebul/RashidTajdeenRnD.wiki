@@ -12,8 +12,9 @@
   - [ ] Create bpy functions to vary the parameters
   - [ ] Generate dataset by randomly varying all parameters
 - Stretch goals
-  - [ ] Map requirements to generate data in an easy-to-access way
   - [ ] Log the useful data to Neptune AI
+  - [ ] Map requirements to generate dataset in an easy-to-access way
+  - [ ] Test the model with the generated dataset and verify the results
 
 ## June 15th
 
