@@ -3,6 +3,10 @@
 #### Goal
 
 - [ ] Final proposal
+- [ ] Gather parameters that could be varied in blender, and create bpy functions to vary it
+- [ ] Gather sample requirements from test engineer
+- [ ] Define the DNN to be used in production
+- [ ] Generate dataset by randomly varying all parameters
 
 ## June 15th
 
