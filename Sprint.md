@@ -1,12 +1,19 @@
 ## July 15th
 
 #### Goal
-
-- [ ] Final proposal
-- [ ] Gather parameters that could be varied in blender, and create bpy functions to vary it
-- [ ] Gather sample requirements from test engineer
-- [ ] Define the DNN to be used in production
-- [ ] Generate dataset by randomly varying all parameters
+- Report
+  - [ ] Final proposal
+- Definitions
+  - [ ] Define the end application(classification/regression/segmentation)
+  - [ ] Gather parameters that could be varied in blender
+  - [ ] Gather sample requirements from test engineer
+  - [ ] Define the DNN to be used in production
+- Technical
+  - [ ] Create bpy functions to vary the parameters
+  - [ ] Generate dataset by randomly varying all parameters
+- Stretch goals
+  - [ ] Map requirements to generate data in an easy-to-access way
+  - [ ] Log the useful data to Neptune AI
 
 ## June 15th
 
