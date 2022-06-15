@@ -1,25 +1,31 @@
+## July 15th
+
+#### Goal
+
+- [ ] Final proposal
+
 ## June 15th
 
 #### Goal
 
-- Draft proposal 
-- Summary of AI testing -> to be used in the introduction update wiki
-- Goal of RnD write 1 paragraph 
-- Do something with technical requirement like blender
-- Use python/cpp modules instead of jupyter notebooks, in one automated pipeline (pytorch template), with online logging
+- [x] Draft proposal 
+- [x] Summary of AI testing -> to be used in the introduction update wiki
+- [x] Goal of RnD write 1 paragraph 
+- [x] Do something with technical requirement like blender
+- [x] Use python/cpp modules instead of jupyter notebooks, in one automated pipeline (pytorch template), with online logging
   - \<defining the model and tasks on DNN\>
-- Create one simple DSL
-- Presentation - What is the problem and why is it important?
-- Update Readme
+- [x] Create one simple DSL
+- [ ] Presentation - What is the problem and why is it important?
+- [x] Update Readme
 
 ## May 16th 
 
 #### Goal
 
-- Draft proposal 
-- Summary of AI testing -> to be used in the introduction update wiki
-- Goal of RnD write 1 paragraph 
-- Do something with technical requirement like blender 
+- [ ] Draft proposal 
+- [ ] Summary of AI testing -> to be used in the introduction update wiki
+- [ ] Goal of RnD write 1 paragraph 
+- [ ] Do something with technical requirement like blender 
 
 #### Log
 
