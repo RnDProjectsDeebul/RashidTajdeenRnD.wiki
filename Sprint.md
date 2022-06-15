@@ -13,6 +13,7 @@
   - [ ] Use scheduler, augmentation and optimizers
   - [ ] Create bpy functions to vary the parameters
   - [ ] Generate dataset by randomly varying all parameters
+  - [ ] Comparison of loss functions
 - Stretch goals
   - [ ] Log the useful data to Neptune AI
   - [ ] Map requirements to generate dataset in an easy-to-access way
