@@ -9,6 +9,8 @@
   - [ ] Gather sample requirements from test engineer
   - [ ] Define the DNN to be used in production
 - Technical
+  - [ ] Run in cluster
+  - [ ] Use scheduler, augmentation and optimizers
   - [ ] Create bpy functions to vary the parameters
   - [ ] Generate dataset by randomly varying all parameters
 - Stretch goals
