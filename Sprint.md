@@ -1,3 +1,15 @@
+## August 15th
+
+#### Goal
+- July 27th
+  - [ ] Final proposal
+- August 3rd
+  - [ ] Generate a DNN for regression.
+  - [ ] Define the end application(classification/regression/segmentation)
+  - [ ] Gather parameters that could be varied in blender
+  - [ ] Gather sample requirements from test engineer
+  - [ ] Define the DNN to be used in production
+
 ## July 15th
 
 #### Goal
