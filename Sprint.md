@@ -1,9 +1,7 @@
 ## August 15th
 
 #### Goal
-- July 27th
-  - [ ] Final proposal
-- August 3rd
+- Completed
   - [x] Generate a DNN for regression.
     - Generated a DNN pipeline that learns and predicts drone distance
   - [x] Define the end application(classification/regression/segmentation)
@@ -18,8 +16,16 @@
     - Added sample BDDs
   - [x] Create bpy functions to vary the parameters
   - [x] Generate dataset by randomly varying all parameters
-  - [x] Run in cluster
-    - Training and predicting doesn't take so long.
+
+- Stretch goals
+  - [x] Train the DNN with generated dataset
+  - [x] Create corner case test dataset
+  - [x] Create BDD steps to create corner case dataset and test the prediction of DNN
+
+- Not completed
+  - [ ] Final proposal
+  - [ ] Run in cluster
+    - Training and predicting doesn't take so long. Hence used personal machine
   - [ ] Use scheduler, augmentation and optimizers
   - [ ] Comparison of loss functions (metrics)
 
