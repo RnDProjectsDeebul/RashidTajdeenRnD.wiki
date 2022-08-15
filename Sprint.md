@@ -4,11 +4,24 @@
 - July 27th
   - [ ] Final proposal
 - August 3rd
-  - [ ] Generate a DNN for regression.
-  - [ ] Define the end application(classification/regression/segmentation)
-  - [ ] Gather parameters that could be varied in blender
-  - [ ] Gather sample requirements from test engineer
-  - [ ] Define the DNN to be used in production
+  - [x] Generate a DNN for regression.
+    - Generated a DNN pipeline that learns and predicts drone distance
+  - [x] Define the end application(classification/regression/segmentation)
+    - Stick to drone application for now and expand in the later sprints
+  - [x] Gather parameters that could be varied in blender
+    - Object
+    - Distance
+    - Environment and lighting (combined)
+    - Additional object
+    - Camera blur
+  - [x] Gather sample requirements from test engineer
+    - Added sample BDDs
+  - [x] Create bpy functions to vary the parameters
+  - [x] Generate dataset by randomly varying all parameters
+  - [x] Run in cluster
+    - Training and predicting doesn't take so long.
+  - [ ] Use scheduler, augmentation and optimizers
+  - [ ] Comparison of loss functions (metrics)
 
 ## July 15th
 
