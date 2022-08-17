@@ -25,7 +25,6 @@
 - Not completed
   - [ ] Final proposal
   - [ ] Run in cluster
-    - Training and predicting doesn't take so long. Hence used personal machine
   - [ ] Use scheduler, augmentation and optimizers
   - [ ] Comparison of loss functions (metrics)
 
